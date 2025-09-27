@@ -1,0 +1,54 @@
+@import "../style/var";
+.homePage {
+  display: flex;
+  justify-content: center;
+  padding: 10vh 0;
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  .searchBar {
+    display: flex;
+    gap: 10;
+    background-color: white;
+    border-radius: 40px;
+    overflow: hidden;
+    min-height: 50px;
+    position: relative;
+    padding-right: 50px;
+    input {
+      border: none;
+      background-color: transparent;
+      box-shadow: none;
+      outline: none;
+    }
+    button {
+      position: absolute;
+      right: 10px;
+      border-radius: 50%;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: $primary;
+      width: 42px;
+      height: 42px;
+      color: white;
+      border: 1px solid $primary;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .homePage_inner {
+    width: 90%;
+    max-width: 600px;
+  }
+  .loading {
+    color: #fff;
+    font-size: 1.5rem;
+    padding: 2rem 0;
+  }
+  .weatherData {
+    padding: 2rem 0;
+    color: #fff;
+  }
+}
